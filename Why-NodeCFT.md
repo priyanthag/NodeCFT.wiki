@@ -1,0 +1,1 @@
+NodeCFT is a simple tool that developed to solve the issues i have been facing when executing the CFT file via AWS CLI 
